@@ -1,5 +1,5 @@
 import { GraduationCap, Briefcase, ArrowRight } from 'lucide-react'
-import { skills, experience, LINKS } from '../data'
+import { skills, experience, } from '../data'
 import Reveal from './Reveal'
 
 // dark glass-il kaanaan: valare dark icon colours (GitHub, Next.js) light aakkunnu
@@ -78,10 +78,7 @@ export default function Skills() {
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-fg/60 sm:text-base">
               A continuous journey of learning, building and growing as a developer.
             </p>
-            <a href={LINKS.resume} download
-              className="mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-on-accent transition hover:opacity-90">
-               Resume <ArrowRight size={16} />
-            </a>
+            
           </Reveal>
 
           <Reveal delay={0.1}>

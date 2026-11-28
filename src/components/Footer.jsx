@@ -11,7 +11,7 @@ const quick = [
   ['Certifications', '#certifications'],
   ['Contact', '#contact'],
 ]
-const tech = ['Buliding responsive website','Custamized Sites','Web Application', 'Portfolio','Wordpress website','Elementor Project ']
+const tech = ['Buliding responsive website','Dynamic web pages','Wordpress website','Web Application','Custamized sites','Digital invitation','Portfolio sites','Elementor project ']
 
 function subscribe(e) {
   e.preventDefault()

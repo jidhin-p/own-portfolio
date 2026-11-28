@@ -1,7 +1,8 @@
 import { color } from 'framer-motion'
+import { title } from 'framer-motion/client'
 import { Icon } from 'lucide-react'
 import { FaHtml5, FaCss3Alt, FaReact, FaGitAlt, FaPhp, FaWordpress, FaGithub } from 'react-icons/fa'
-import { SiJavascript, SiTailwindcss, SiMysql, SiSupabase, SiNextdotjs, SiLaravel } from 'react-icons/si'
+import { SiJavascript, SiTailwindcss, SiMysql, SiSupabase, SiNextdotjs, SiLaravel, SiCloudflare, SiVercel, SiNetlify } from 'react-icons/si'
 
 export const skills = [
   { name: 'HTML', Icon: FaHtml5, color: '#e34f26' },
@@ -17,10 +18,13 @@ export const skills = [
   { name: 'Supabase', Icon: SiSupabase, color: '#3ECF8E'},
   { name: 'Next.js', Icon: SiNextdotjs, color: '#000000'},
   { name: 'Laravel', Icon: SiLaravel, color:'#F05340'},
+  { name: 'Cloudflare', Icon: SiCloudflare, color:'#f68903'},
+  { name: 'Vercel', Icon: SiVercel, color:'#000000'},
+  { name: 'Netflify', Icon: SiNetlify, color:'#068074'}
 ] 
 
 export const experience = [
-  { role: 'Frontend Web Developer', place: 'Squarebraket, Thrissur', time: '2026 – 3 months',
+  { role: 'Frontend Web Developer', place: 'Squarebraket, Thrissur', time: '2026',
     text: 'Building responsive, production web interfaces.' },
   { role: 'Full Stack Developer Course', place: 'Avodha', time: '2024 – 2025',
     text: 'HTML, CSS, JavaScript, PHP, MySQL, real project builds.' },
@@ -30,9 +34,10 @@ export const experience = [
 
 export const projects = [
   { title: 'BikeLeague', desc: 'Motorcycle and scooter review and information website.', tags: ['HTML', 'CSS', 'JS','Wordpress','Elementor'], cat: 'Intern Projects', img: '/bikeleague.png', link: 'https://www.bikeleague.in/yamaha-motorcycles-in-india/' },
-  { title: 'NowGo', desc: 'Where People can find hiden traveling spot in Kerala ,(Localy running , currently Working).', tags: ['HTML','CSS','JS','PHP', 'MySQL'], cat: 'Web Apps', img: '/nowgo.png', link: '#' },
-  { title: 'Welvetskie', desc: 'Travel and migration agency website.(internship Project)', tags: ['Wordpress', 'Elementor'], cat: 'Intern Projects', img: '/welvetskie.png', link: 'https://welvetskie.com/' },
-  { title: 'Portfolio', desc: 'This site: React, Tailwind and 3D with Three.js.', tags: ['HTML','CSS','React', 'Three.js'], cat: 'Personal', img: '/portfolio.png', link: 'https://jidhin-mztj5vnsn-jidhin.vercel.app/' },
+  { title: 'NowGo', desc: 'Where People can find & Explore traveling spot in Kerala.', tags: ['HTML','CSS','JS','PHP', 'MySQL'], cat: 'Web Apps', img: '/nowgo.png', link: '#' },
+  { title: 'Welvetskie', desc: 'Tissue manufacturing company website.(intern Project)', tags: ['Wordpress', 'Elementor'], cat: 'Intern Projects', img: '/welvetskie.png', link: 'https://welvetskie.com/' },
+  { title: 'Portfolio', desc: 'This site: React, Tailwind and 3D with Three.js.', tags: ['HTML','CSS','React', 'Three.js'], cat: 'Personal', img: '/portfolio.png'},
+  { title: '7DigitStore', desc: 'Gadget store creation for WhatsApp through order set up.', tags: ['HTML', 'CSS', 'JS','GitHub',], cat: 'Personal', img:'/7digitstore.png', link: ''}
 ]
 
 
@@ -43,6 +48,7 @@ export const certificates = [
   { title: 'Internship Experiance Certification', issuer: 'Squarebraket Innovation ', year: '2026-3 Month', img: '/internship.png',},
   { title: 'NSDC Skill India Certification', issuer: 'Ministry of Skill Development and Entrepreneurship (MSDE), Government of India', year: '2026', img:'',},
   { title: 'Redteam CICSA Certification', issuer: 'RedTeam Hacker Accademy', year: '2024-2025', img:'', },
+  { title: 'Cyber First Responder', issuer: 'Kerala Police', year:'2026', img:'/cyberresponse.png'}
 ]
 
 
@@ -51,7 +57,6 @@ export const LINKS = {
   linkedin: 'https://www.linkedin.com/in/jidhin-p/',
   Instagram: 'https://www.instagram.com/_jidhin_._/',
   email: 'jidhinj61@gmail.com',
-  resume: '/Jidhin_p.pdf',
 }
 
 // About-ile 3aamathe stat (Projects/Certifications auto aanu)
